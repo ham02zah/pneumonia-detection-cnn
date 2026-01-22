@@ -2,7 +2,7 @@
 This project detects pneumonia from chest X-ray images using deep learning.
 
 # Pneumonia Detection using CNN
-
+ 
 ## Overview
 This project detects pneumonia from chest X-ray images using deep learning.
 
